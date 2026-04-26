@@ -1,0 +1,37 @@
+{
+  "name": "smokeyp-whats-available",
+  "version": "0.1.0",
+  "description": "Explicit slash command for finding relevant installed Codex skills, plugins, apps, agents, and MCP servers for a user task.",
+  "author": {
+    "name": "SmokeyP"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "plugins",
+    "apps",
+    "agents",
+    "routing",
+    "inventory"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SmokeyP What's Available",
+    "shortDescription": "Find the best local Codex capabilities for a task",
+    "longDescription": "Use the explicit /smokeyp-whats-available:whats-available command to inspect the local Codex installation, including symlinked skills and plugin-provided capabilities, then rank what is usable right now above installed but inactive options and suggest a practical workflow.",
+    "developerName": "SmokeyP",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Run /smokeyp-whats-available:whats-available for this task.",
+      "What local Codex capabilities should I use for this task?",
+      "Find relevant installed skills, plugins, apps, and agents."
+    ],
+    "brandColor": "#2563EB",
+    "screenshots": []
+  }
+}

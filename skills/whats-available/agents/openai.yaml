@@ -1,0 +1,7 @@
+interface:
+  display_name: "What's Available"
+  short_description: "Find relevant local Codex capabilities for a task"
+  brand_color: "#2563EB"
+  default_prompt: "Use $whats-available to inspect installed Codex skills, plugins, apps, agents, and MCP servers for a task."
+policy:
+  allow_implicit_invocation: false
